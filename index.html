@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lanchonete Escolar</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f4f8;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background-color: #0077b6;
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background-color: #90e0ef;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .cardapio {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    .item {
+      background-color: white;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      width: 200px;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .item img {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 0.5rem;
+    }
+
+    .horarios {
+      background-color: #caf0f8;
+      border-left: 5px solid #0077b6;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+
+    @media(max-width: 600px) {
+      .cardapio {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+    #pagamento {
+  background-color: #e0f7fa;
+  border-left: 5px solid #00b4d8;
+  padding: 1.5rem;
+  margin: 2rem auto;
+  max-width: 900px;
+  border-radius: 8px;
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#horarios">Horários</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <h1>Lanchonete Escolar</h1>
+    <p>Sabores que alimentam o corpo e a mente!</p>
+  </section>
+
+  <section id="cardapio">
+    <h2>🍽️ Cardápio</h2>
+    <div class="cardapio">
+      <div class="item">
+        <img src="sanduiche.jpg" alt="Sanduíche Natural">
+        <h3>Sanduíche Natural</h3>
+        <p>R$ 6,00</p>
+      </div>
+      <div class="item">
+        <img src="suco.jpg" alt="Suco de Frutas">
+        <h3>Suco de Frutas</h3>
+        <p>R$ 4,00</p>
+      </div>
+      <div class="item">
+        <img src="bolo.jpg" alt="Bolo Caseiro">
+        <h3>Bolo Caseiro</h3>
+        <p>R$ 3,50</p>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="horarios" class="horarios">
+    <h2>🕒 Horários de Funcionamento</h2>
+    <p><strong>Segunda a Sexta-feira</strong></p>
+    <ul>
+      <li>Período Matutino: <strong>10:00 às 10:15</strong></li>
+      <li>Período Vespertino: <strong>15:00 às 15:15</strong></li>
+    </ul>
+    <p>Durante esses horários, oferecemos atendimento rápido e alimentos fresquinhos para todos os alunos!</p>
+
+    <section id="pagamento">
+        <h2>💳 Formas de Pagamento</h2>
+        <p>Para facilitar a vida dos nossos alunos, aceitamos diversas formas de pagamento:</p>
+        <ul>
+          <li><strong>Dinheiro</strong> – Pagamento direto no balcão.</li>
+          <li><strong>Pix</strong> – Chave: <em>lanchonete@escola.com.br</em></li>
+          <li><strong>Cartão de Débito</strong> – Máquinas disponíveis no local.</li>
+          <li><strong>Cartão de Crédito</strong> – Parcelamento disponível para valores acima de R$ 20,00.</li>
+          <li><strong>Carteirinha Escolar Pré-paga</strong> – Recarga disponível na secretaria.</li>
+        </ul>
+        <p>⚠️ Lembre-se: pagamentos devem ser feitos dentro do horário de funcionamento da lanchonete.</p>
+      </section>
+      
+  </section>
+
+  <section id="contato">
+    <h2>📬 Contato</h2>
+    <p>Tem sugestões ou dúvidas? Envie um e-mail para <strong>lanchonete@escola.com.br</strong></p>
+  </section>
+
+  <footer>
+    &copy; 2025 Lanchonete Escolar • Colégio Estadual Unidade Polo • Arapongas, PR
+  </footer>
+
+</body>
+</html>
